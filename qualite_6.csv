@@ -1,0 +1,10 @@
+instance,policy,quality,temperature,normalized,seed,attempts,successes,failures,success_rate
+qualite_6,uniforme,,,false,101,300,252,48,0.84
+qualite_6,uniforme,,,false,202,300,255,45,0.85
+qualite_6,uniforme,,,false,303,300,248,52,0.8266666666666667
+qualite_6,glouton,valeur,0,true,101,300,0,300,0.0
+qualite_6,glouton,valeur,0,true,202,300,0,300,0.0
+qualite_6,glouton,valeur,0,true,303,300,0,300,0.0
+qualite_6,glouton,densite,0,true,101,300,300,0,1.0
+qualite_6,glouton,densite,0,true,202,300,300,0,1.0
+qualite_6,glouton,densite,0,true,303,300,300,0,1.0

@@ -1,0 +1,4 @@
+instance,policy,quality,temperature,normalized,seed,attempts,successes,failures,success_rate
+cours_3,uniforme,,,false,101,300,188,112,0.6266666666666667
+cours_3,uniforme,,,false,202,300,206,94,0.6866666666666666
+cours_3,uniforme,,,false,303,300,208,92,0.6933333333333334
