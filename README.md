@@ -12,7 +12,7 @@ Projet de groupe d'algorithmique avancée en M1.
 | RAKOTOZANAKA Aurelien | [@AurelienRktz](https://github.com/AurelienRktz) | Coordination, chargement des instances, validation, tentative uniforme et solveur à budget |
 | Diane (nom à compléter) | À compléter | Qualités, glouton, softmax et vérification du tirage pondéré |
 | Somayah (nom à compléter) | À compléter | Protocole expérimental, CSV et agrégation des résultats |
-| Sammy (nom à compléter) | À compléter | Tests complémentaires, cas limites et interface en ligne de commande |
+| MAROLAHY Sammy Frederic | [@Samvitch14](https://github.com/Samvitch14) | Tests complémentaires, cas limites et interface en ligne de commande |
 | Steve (nom à compléter) | À compléter | Courbe, analyse des résultats et compte rendu final |
 
 ## État du projet
