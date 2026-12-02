@@ -10,10 +10,10 @@ Projet de groupe d'algorithmique avancée en M1.
 | Membre | Compte GitHub | Responsabilité principale |
 |---|---|---|
 | RAKOTOZANAKA Aurelien | [@AurelienRktz](https://github.com/AurelienRktz) | Coordination, chargement des instances, validation, tentative uniforme et solveur à budget |
-| Diane (nom à compléter) | À compléter | Qualités, glouton, softmax et vérification du tirage pondéré |
-| Somayah (nom à compléter) | À compléter | Protocole expérimental, CSV et agrégation des résultats |
+| RAZAFINDRAJERY Andriane Saphah Diane | [@Saphah](https://github.com/Saphah)| Qualités, glouton, softmax et vérification du tirage pondéré |
+| ANDRIAMANOHISOA Somaya Tahiry | [@maya069](https://github.com/maya069) | Protocole expérimental, CSV et agrégation des résultats |
 | MAROLAHY Sammy Frederic | [@Samvitch14](https://github.com/Samvitch14) | Tests complémentaires, cas limites et interface en ligne de commande |
-| Steve (nom à compléter) | À compléter | Courbe, analyse des résultats et compte rendu final |
+| MAHATANA Steeven Chris | [@Neveets-chris](https://github.com/Neveets-chris) | Courbe, analyse des résultats et compte rendu final |
 
 ## État du projet
 
